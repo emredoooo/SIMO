@@ -9,9 +9,9 @@ Aplikasi manajemen optik **Mobile-First PWA** untuk operasional kasir lewat HP, 
 
 ## Tech Stack
 - **Backend & Web App (PWA):** PHP 8.2+ / Laravel 12 (Blade + Tailwind CSS CDN + Alpine.js, Mobile-First Bottom Nav + Desktop Sidebar)
-- **Database:** PostgreSQL 16 (atau MySQL 8+ untuk development lokal Laragon/Herd)
+- **Database:** MySQL 8.0 + phpMyAdmin (`http://localhost:8081`)
 - **WhatsApp Bot Mini-Service:** Node.js (`wa-bot/`) menggunakan `@whiskeysockets/baileys` + anti-ban queue + fallback `wa.me`
-- **Server Produksi:** Linux VM di Proxmox + Docker Compose (`app`, `nginx`, `db`, `wa-bot`, `cloudflared`) + Cloudflare Tunnel
+- **Server Produksi:** Linux VM di Proxmox + Docker Compose (`app`, `nginx`, `db`, `phpmyadmin`, `wa-bot`, `cloudflared`) + Cloudflare Tunnel
 
 ---
 
@@ -85,7 +85,7 @@ npm start
 
 ## Deployment Produksi (Proxmox Linux VM + Docker + Cloudflare Tunnel)
 1. Clone repo ke VM Ubuntu/Debian di Proxmox.
-2. Siapkan `.env` dari `.env.example` (atur `DB_HOST=db`, `DB_CONNECTION=pgsql`, `WA_BOT_URL=http://wa-bot:3001`, `WA_BOT_API_KEY` yang kuat).
+2. Siapkan `.env` dari `.env.example` (atur `DB_HOST=db`, `DB_CONNECTION=mysql`, `DB_PORT=3306`, `WA_BOT_URL=http://wa-bot:3001`, `WA_BOT_API_KEY` yang kuat).
 3. Jalankan stack:
    ```bash
    docker compose up -d --build

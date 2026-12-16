@@ -92,7 +92,7 @@ Status Proyek       : Tahap 1 (Fase 1 MVP) — Scaffolding & Core Implementasi S
 [x] Requirement gathering (wawancara.txt & wawancara-2.txt)
 [x] Desain UI/UX Figma + revisi tema Biru #014AAD & Logo OA #FF1616 (Approved)
 [x] Setup Git/GitHub docs (README.md, .gitignore) & Handoff (dokumentasi.txt)
-[x] Setup Docker Compose + Nginx + PostgreSQL + Backup script untuk Proxmox
+[x] Setup Docker Compose + Nginx + MySQL 8 + phpMyAdmin (:8081) + Backup script untuk Proxmox
 [x] Inisialisasi Laravel Skeleton, Migrations (17 file / 19 tabel), & Seeder
 [x] Implementasi Services (5), Controllers (8), Middleware (1), & PWA Views (11)
 [x] Implementasi & Unit Test Node.js Baileys WA Bot (wa-bot/: 3/3 test PASS)
@@ -105,13 +105,12 @@ Status Proyek       : Tahap 1 (Fase 1 MVP) — Scaffolding & Core Implementasi S
 5. HASIL VERIFIKASI TERAKHIR (2026-12-16)
 --------------------------------------------------------------------------------
 - GitHub Repo     : https://github.com/emredoooo/SIMO.git
-- Docker Live     : 4 container UP (simo_app, simo_nginx, simo_db, simo_wa_bot)
+- Docker Live     : 5 container UP (simo_app, simo_nginx, simo_db [MySQL 8.0], simo_phpmyadmin [:8081], simo_wa_bot)
   * `composer install` (106 packages, Laravel v12.77.0) -> OK
-  * `php artisan migrate:fresh --seed --force` (17 migrations + seeder) -> OK
+  * `php artisan migrate:fresh --seed --force` (17 migrations + seeder di MySQL 8.0) -> OK
+  * `http://localhost:8081` (phpMyAdmin) -> HTTP 200 OK
   * `wa-bot /health` -> `{"ok":true,"service":"simo-wa-bot"}`
-  * Smoke test HTTP end-to-end di http://localhost:8080 (login owner@alfaoptik.id)
-    -> /dashboard, /orders, /orders/create, /orders/1, /warehouses, /commissions,
-       /whatsapp, /expenses, /settings SEMUA HTTP 200 OK!
+  * Smoke test HTTP di http://localhost:8080 (login owner@alfaoptik.id) -> HTTP 200 OK!
 - `node --test wa-bot/test/bot.test.js` -> PASS 3/3 (normalisasi nomor HP Indo,
   antrian anti-ban jeda acak, HTTP server auth X-API-Key, /send & /send-bulk)
 

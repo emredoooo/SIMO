@@ -9,17 +9,19 @@ services:
     volumes:
       - ./:/var/www/html
     environment:
-      - DB_CONNECTION=pgsql
+      - DB_CONNECTION=mysql
       - DB_HOST=db
-      - DB_PORT=5432
+      - DB_PORT=3306
       - DB_DATABASE=${DB_DATABASE:-simo_alfaoptik}
       - DB_USERNAME=${DB_USERNAME:-simo}
       - DB_PASSWORD=${DB_PASSWORD:-simo_secret}
       - WA_BOT_URL=http://wa-bot:3001
       - WA_BOT_API_KEY=${WA_BOT_API_KEY:-simo-secret-key}
     depends_on:
-      - db
-      - wa-bot
+      db:
+        condition: service_healthy
+      wa-bot:
+        condition: service_started
     networks:
       - simo_net
 
@@ -38,15 +40,37 @@ services:
       - simo_net
 
   db:
-    image: postgres:16-alpine
+    image: mysql:8.0
     container_name: simo_db
     restart: unless-stopped
     environment:
-      POSTGRES_DB: ${DB_DATABASE:-simo_alfaoptik}
-      POSTGRES_USER: ${DB_USERNAME:-simo}
-      POSTGRES_PASSWORD: ${DB_PASSWORD:-simo_secret}
+      MYSQL_DATABASE: ${DB_DATABASE:-simo_alfaoptik}
+      MYSQL_USER: ${DB_USERNAME:-simo}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-simo_secret}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-simo_root_secret}
     volumes:
-      - simo_pgdata:/var/lib/postgresql/data
+      - simo_mysqldata:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-simo_root_secret}"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+    networks:
+      - simo_net
+
+  phpmyadmin:
+    image: phpmyadmin:latest
+    container_name: simo_phpmyadmin
+    restart: unless-stopped
+    ports:
+      - "8081:80"
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      UPLOAD_LIMIT: 64M
+    depends_on:
+      db:
+        condition: service_healthy
     networks:
       - simo_net
 
@@ -80,7 +104,7 @@ services:
   #     - simo_net
 
 volumes:
-  simo_pgdata:
+  simo_mysqldata:
   simo_wa_auth:
 
 networks:
