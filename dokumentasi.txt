@@ -63,6 +63,9 @@ Status Proyek       : Tahap 1 (Fase 1 MVP) — Scaffolding & Core Implementasi S
 2. IDENTITAS DESAIN & FIGMA (APPROVED OWNER)
 --------------------------------------------------------------------------------
 - Figma URL     : https://www.figma.com/design/7Msy9wRZaFGalFJHAchw1s
+- Cakupan Layar : 15 Layar Mobile-First (Page 01: 01–06 Core + 07–15 Modul
+                  Lengkap & Preview Fase 2) + Desktop Executive Dashboard
+                  (Page 02) + Design System & Variables (Page 03)
 - Warna Primary : #014AAD (Biru Alfa Optik) | Dark: #01337A | Soft: #E8F0FE
 - Aksen Logo    : #FF1616 (Merah pada huruf O di emblem OA & kata "OPTIK")
 - Tipografi     : Plus Jakarta Sans
@@ -90,7 +93,7 @@ Status Proyek       : Tahap 1 (Fase 1 MVP) — Scaffolding & Core Implementasi S
 4. CHECKLIST PROGRESS PROYEK
 --------------------------------------------------------------------------------
 [x] Requirement gathering (wawancara.txt & wawancara-2.txt)
-[x] Desain UI/UX Figma + revisi tema Biru #014AAD & Logo OA #FF1616 (Approved)
+[x] Desain UI/UX Figma Lengkap 15 Layar (01–15 Mobile + Desktop + Design System)
 [x] Setup Git/GitHub docs (README.md, .gitignore) & Handoff (dokumentasi.txt)
 [x] Setup Docker Compose + Nginx + MySQL 8 + phpMyAdmin (:8081) + Backup script untuk Proxmox
 [x] Inisialisasi Laravel Skeleton, Migrations (17 file / 19 tabel), & Seeder
