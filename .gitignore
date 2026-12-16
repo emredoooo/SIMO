@@ -1,0 +1,36 @@
+# System & Dependencies
+/vendor/
+/node_modules/
+/wa-bot/node_modules/
+/wa-bot/auth_info/
+/public/build/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+
+# Environment & Local Secrets
+.env
+.env.backup
+.env.production
+wa-bot/.env
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+*.sqlite
+*.db
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

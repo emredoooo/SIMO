@@ -1,0 +1,41 @@
+1. Soal Harga Rahasia (rudiyantox) & Harga Nego
++ Di SIMO nanti, apakah harga patokan minimal tetap mau ditampilkan ke kepala toko/staff (atau tetap disamarkan pakai kode huruf), lalu sistem otomatis mengunci/memblokir kalau mereka input harga di bawah patokan?
+- harga di aplikasi menggunakan nominal angka (samaran harga menggunakan huruf hanya di tag produk untuk membantu pegawai melihat harga patokan dan menjadi model bernegosiasi dengan pelanggan), namun jika ada potongan harga yang disetujui owner maka akan menggunakan metode 'potongan rp'
++ Kalau pegawai jago nego dan berhasil jual di atas harga patokan, apakah selisihnya murni masuk omzet toko atau ada insentif tambahan buat pegawai?
+- selisihnya akan tetap masuk ke toko namun owner minta untuk ditampilkan di laporan nanti untuk bahan pengambilan keputusan saat memberikan komisi kepada pegawai cabang.
++ Apakah owner bersedia mulai menerapkan kode SKU/barcode internal (misal FRM-001) di setiap frame agar pelacakan stok antar 3 gudang akurat?
+- sepertinya ini rumit bro. tapi owner bilang saat dia belanja atau retur frame, setiap frame itu sudah memiliki kode nya sendiri dan owner tinggal memfotokan kodenya untuk dikirim retur ke pemasok.
+
+2. Soal Mekanisme "Koordinasi ke Owner" (Approval)
+- owner tetap ingin pegawai berkoordinasi langsung seperti biasanya byphone, owner juga tidak menginginkan notifikasi karna menurut owner hal itu asalkan bisa dipantau di dashboard sudah cukup.
+
+3. Detail Komisi Pegawai & Lensa Pecah (lihat wawancara.txt, L52-L63)
++ Komisi pemeriksaan dan faset untuk pegawai itu nominal tetap (misal Rp10.000/kacamata) atau persentase? Apakah sama untuk semua jenis lensa (single vision vs progresif)?
+- komisi pemeriksaan 5k dan komisi faset 5k
++ Karena tiap cabang ada 2 pegawai, dalam 1 transaksi apakah pemeriksa dan tukang faset bisa orang yang berbeda? (Penting biar di form transaksi ada pilihan petugas pemeriksa & petugas faset terpisah).
+- ya, bisa jadi si x yang melakukan pemeriksaan dan si y yang melakukan proses faset. tapi bisa jadi hanya si x sendiri yang melaukan pemeriksaan da faset ketika si y sedang izin.
++ Target bonus (misal Rp20 juta) itu dihitung per cabang atau per pegawai?
+- percabang
++ Untuk lensa pecah/gagal faset, apakah di sistem cukup dicatat stok rusak + kerugian toko, lalu fitur potong gaji sifatnya opsional (owner isi nominal denda manual jika diperlukan)?
+- cukup dicatat stok rusak + kerugian toko, lalu fitur potong gaji sifatnya opsional (owner isi nominal denda manual jika diperlukan)
+
+4. Alur Verifikasi & Pencairan Komisi Sales Freelance
++ Mulai pakai SIMO, apakah sales freelance akan didaftarkan datanya (minimal Nama, No WA, No Rekening) supaya kasir tinggal pilih nama sales di nota?
+- ya, kedepannya begitu. dan owner juga ingin sales freelance ini mendapatkan notifikasi saat orang yang dia kirim melakukan transaksi di alfa optik dan nominal closingnya. untuk komisi akan dibayarkan perbulan ketika tutup buku.
++ Bagaimana kalau pelanggan lupa menyebut nama sales saat di toko, lalu sales baru mengabari owner besoknya? Apakah owner butuh fitur edit/tautkan nama sales ke transaksi yang sudah masuk?
+- ya, sejauh ini belum ada sop pegawai menanyakan apakah pelanggan dikirim oleh sales atau datang sendiri, namun kedepannya pegawai akan menerapkan sop tersebut. lalu jika memang ada kejadian salah menginputkan nama sales maka tetap butuh fitur edit yang tetap bisa di tracking.
++ Komisi sales dibayarkan langsung per transaksi lunas, atau dikumpulkan lalu dibayar mingguan/bulanan?
+- saat transaksi selesai/lunas sales akan mendapatkan notifikasi melalui wa, komisi akan dibayarkan setiap akhir bulan ketika tutup buku.
+
+5. Detail Pelacakan Lensa & Transfer Antar 3 Gudang
++ Untuk lensa stok, seberapa detail yang sanggup diinput pegawai tiap hari: cukup per jenis lensa (misal Bluecromic 1.56), atau sampai detail ukuran minus/silinder (misal Bluecromic 1.56 SPH -1.50 CYL -0.50)? (Kalau sampai ukuran, data awal & input stok opname jauh lebih banyak).
+- sampai detail ukuran minus/silinder
++ Saat pindah barang antar 3 gudang (Pulung Kencana ↔ Penawartama ↔ Rumah Owner), apakah butuh status Dikirim → Diterima (ada konfirmasi penerima) biar ketahuan barangnya sedang di jalan atau sudah sampai?
+- tidak perlu, yang penting transaksi nya tercatat jelas saja.
+
+6. Perangkat Toko & Biaya WhatsApp
++ Karena di toko belum ada perangkat sama sekali (PC/tablet/printer belum ada), apakah owner berencana beli minimal Tablet/Laptop + Printer Thermal Bluetooth untuk tiap cabang, atau sementara kasir akan input pakai HP dan kirim nota via WA (tanpa cetak kertas)?
+- untuk sementara kasir akan menginput melalui hp dan akan mengirimkan nota via whatsapp.
++ Untuk fitur WhatsApp (struk, notif kacamata jadi, & pengingat 6 bulan): apakah owner siap bayar langganan WA Gateway bulanan agar serba otomatis, atau di tahap awal cukup tombol "Kirim via WA" (klik manual, teks sudah otomatis terisi, gratis)?
+- Untuk fitur WhatsApp, saya menawarkan owner untuk menghandle menggunakan bot dengan bayleis (karna transaksi setiap cabang juga rata rata jarang mencapai 10 transaksi perhari dan saya rasa masih aman menggunakan ini) 
+

@@ -1,0 +1,16 @@
+{
+  "name": "simo-wa-bot",
+  "version": "1.0.0",
+  "description": "Mini-service WhatsApp Bot (Baileys) untuk SIMO Alfa Optik",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/bot.test.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "pino": "^9.5.0",
+    "qrcode": "^1.5.4"
+  }
+}

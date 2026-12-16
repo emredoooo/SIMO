@@ -1,0 +1,129 @@
+================================================================================
+DOKUMENTASI KONTEKS & HANDOFF AGENT — SIMO (ALFA OPTIK)
+================================================================================
+File ini berfungsi sebagai "memori bersama" agar saat developer berpindah
+perangkat (PC <-> Laptop <-> PC Kantor) dan berganti AI Agent, agent berikutnya
+langsung memahami konteks bisnis, arsitektur, progress terakhir, dan langkah
+selanjutnya tanpa harus mengulang dari nol.
+
+Terakhir diperbarui : 2026-12-16
+Status Proyek       : Tahap 1 (Fase 1 MVP) — Scaffolding & Core Implementasi Selesai
+
+--------------------------------------------------------------------------------
+1. KONTEKS BISNIS ALFA OPTIK (SUMBER: wawancara.txt & wawancara-2.txt)
+--------------------------------------------------------------------------------
+- Cabang & Gudang (3 lokasi saling tukar stok):
+  1. Cabang Pulung Kencana (Kepala Toko: Rina, Staff: Dedi)
+  2. Cabang Penawartama (Kepala Toko: Sari, Staff: Anton)
+  3. Gudang Rumah Owner (dipakai owner saat event/stok cadangan)
+  -> Transfer antar 3 gudang TIDAK butuh workflow approval "Dikirim->Diterima",
+     cukup langsung berpindah stok & tercatat jelas (dari, ke, produk, qty,
+     siapa pelakunya, kapan).
+- Alur Penjualan & Pembayaran:
+  - Cek mata -> pilih frame & lensa -> DP (atau lunas / cicilan khusus atas
+    izin owner) -> pesan/gosok lensa (faset sendiri per cabang) -> ambil & lunas.
+  - Resep wajib: Nama, Usia, Alamat, No WA, OD & OS (SPH, CYL, AXIS, ADD), PD,
+    Prisma.
+  - Metode bayar: Tunai, QRIS, Transfer.
+  - Koordinasi diskon ("potongan rp"), cicilan khusus, dan garansi tetap by
+    phone ke owner; tidak perlu approval notification di app, cukup tercatat di
+    transaksi & dashboard.
+- Harga Rahasia & Nego:
+  - Di tag fisik pakai cipher huruf "rudiyantox" (1=r,2=u,3=d,4=i,5=y,6=a,7=n,
+    8=t,9=o,0=x -> contoh: 150rb = ryx).
+  - Di aplikasi tampil nominal angka (harga patokan minimal & harga modal HPP).
+  - HPP hanya boleh dilihat oleh role 'owner'.
+  - Jika pegawai berhasil jual di atas harga patokan, selisihnya tercatat sebagai
+    "nego_surplus" untuk laporan pertimbangan komisi owner.
+- Komisi & Denda:
+  - Sales Freelance: komisi 10% flat dari nilai closing nota (setelah diskon).
+    Sah saat transaksi LUNAS -> sistem kirim WA notif ke sales -> dibayar
+    bulanan saat tutup buku. Fitur edit/tautkan sales di transaksi yang sudah
+    masuk WAJIB tercatat di audit_logs.
+  - Pegawai cabang: gaji pokok + komisi Pemeriksaan Rp 5.000 + komisi Faset
+    Rp 5.000 (petugas pemeriksa dan faset bisa orang berbeda dalam 1 nota).
+    Target bonus omzet cabang: Rp 20.000.000/bulan.
+  - Lensa pecah/gagal faset: tercatat di stok rusak + kerugian toko, dan ada
+    field opsional denda potong gaji (diisi manual oleh owner).
+- Produk & Matriks Lensa:
+  - Kategori: Frame (pakai kode supplier), Lensa Stok (dilacak detail sampai
+    ukuran SPH/CYL), Lensa Order (lab), Softlens (lacak expired date), Cairan,
+    Aksesoris.
+- WhatsApp Bot (Node.js Baileys) & Pengingat 6 Bulan:
+  - Nota digital otomatis ke WA pelanggan saat transaksi dibuat.
+  - Notif kacamata siap diambil ke pelanggan.
+  - Notif komisi ke WA sales freelance saat nota lunas.
+  - Pengingat kontrol mata otomatis 6 bulan setelah transaksi terakhir (antrian
+    dengan jeda acak 5-10 detik anti-ban + fallback tombol wa.me manual).
+- White-Label Ready:
+  - Semua aturan (nama optik, cipher, 5k/5k, 10%, target 20jt, warna brand)
+    disimpan di tabel `settings` agar program ini bisa dijual ke optik lain.
+
+--------------------------------------------------------------------------------
+2. IDENTITAS DESAIN & FIGMA (APPROVED OWNER)
+--------------------------------------------------------------------------------
+- Figma URL     : https://www.figma.com/design/7Msy9wRZaFGalFJHAchw1s
+- Warna Primary : #014AAD (Biru Alfa Optik) | Dark: #01337A | Soft: #E8F0FE
+- Aksen Logo    : #FF1616 (Merah pada huruf O di emblem OA & kata "OPTIK")
+- Tipografi     : Plus Jakarta Sans
+- Target Device : Mobile-First PWA (input kasir via HP, owner pantau Android/
+                  iOS) + Desktop Executive View (sidebar #0A1935).
+
+--------------------------------------------------------------------------------
+3. PETA FOLDER & ARSITEKTUR CODEBASE
+--------------------------------------------------------------------------------
+- /app/Models/           -> 16 Eloquent Models (Setting, Warehouse, User, dll.)
+- /app/Services/         -> PriceCipherService, AuditService, StockService,
+                            WhatsAppService, OrderService
+- /app/Http/Controllers/ -> Auth, Dashboard, Order, Warehouse, Commission,
+                            Expense, WhatsApp, Setting
+- /app/Http/Middleware/  -> EnsureRole (RBAC: owner vs staff/kepala_toko)
+- /app/Console/Commands/ -> SendSixMonthReminders (simo:send-reminders)
+- /database/migrations/  -> 16 migration tables
+- /database/seeders/     -> DatabaseSeeder (data realistis Alfa Optik)
+- /resources/views/      -> Blade Mobile-First PWA + Desktop Sidebar views
+- /public/               -> manifest.json, sw.js, images/alfa-logo.svg
+- /wa-bot/               -> Mini-service Node.js Baileys (server.js, src/, test/)
+- /docker/ & docker-compose.yml -> Setup Proxmox Linux VM + Cloudflare Tunnel
+
+--------------------------------------------------------------------------------
+4. CHECKLIST PROGRESS PROYEK
+--------------------------------------------------------------------------------
+[x] Requirement gathering (wawancara.txt & wawancara-2.txt)
+[x] Desain UI/UX Figma + revisi tema Biru #014AAD & Logo OA #FF1616 (Approved)
+[x] Setup Git/GitHub docs (README.md, .gitignore) & Handoff (dokumentasi.txt)
+[x] Setup Docker Compose + Nginx + PostgreSQL + Backup script untuk Proxmox
+[x] Inisialisasi Laravel Skeleton, Migrations (17 file / 19 tabel), & Seeder
+[x] Implementasi Services (5), Controllers (8), Middleware (1), & PWA Views (11)
+[x] Implementasi & Unit Test Node.js Baileys WA Bot (wa-bot/: 3/3 test PASS)
+[x] Jalankan `composer install && php artisan migrate --seed` di PC/Laptop/VM
+[ ] Scan QR WhatsApp Baileys dengan nomor bisnis Alfa Optik (ubah WA_MOCK_MODE=false)
+[ ] Uji coba live 1 minggu di 1 cabang (Pulung Kencana)
+[ ] Fase 2: Engine Promo Paket/Event lanjutan, Modul Klaim BPJS/Asuransi
+
+--------------------------------------------------------------------------------
+5. HASIL VERIFIKASI TERAKHIR (2026-12-16)
+--------------------------------------------------------------------------------
+- GitHub Repo     : https://github.com/emredoooo/SIMO.git
+- Docker Live     : 4 container UP (simo_app, simo_nginx, simo_db, simo_wa_bot)
+  * `composer install` (106 packages, Laravel v12.77.0) -> OK
+  * `php artisan migrate:fresh --seed --force` (17 migrations + seeder) -> OK
+  * `wa-bot /health` -> `{"ok":true,"service":"simo-wa-bot"}`
+  * Smoke test HTTP end-to-end di http://localhost:8080 (login owner@alfaoptik.id)
+    -> /dashboard, /orders, /orders/create, /orders/1, /warehouses, /commissions,
+       /whatsapp, /expenses, /settings SEMUA HTTP 200 OK!
+- `node --test wa-bot/test/bot.test.js` -> PASS 3/3 (normalisasi nomor HP Indo,
+  antrian anti-ban jeda acak, HTTP server auth X-API-Key, /send & /send-bulk)
+
+--------------------------------------------------------------------------------
+6. INSTRUKSI UNTUK AGENT BERIKUTNYA
+--------------------------------------------------------------------------------
+Saat user membuka repo ini di PC/Laptop lain yang sudah terpasang PHP 8.2+,
+Composer, dan Database (MySQL/PostgreSQL):
+1. Baca bagian checklist di atas untuk mengetahui status terakhir.
+2. Pastikan `.env` sudah disalin dari `.env.example` dan `composer install`
+   serta `php artisan migrate --seed` berhasil dijalankan tanpa error.
+3. Jika ada error runtime PHP/Blade/SQL saat pertama kali dijalankan (karena PC
+   awal belum memiliki PHP/Composer saat scaffolding), perbaiki langsung dan
+   update status checklist di file `dokumentasi.txt` ini.
+================================================================================

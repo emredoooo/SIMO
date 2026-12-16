@@ -1,0 +1,101 @@
+wawancara dengan owner alfa optik
+
+1. Skala Bisnis & Gambaran Umum
++ Saat ini ada berapa cabang toko dan berapa gudang? 
+- ada 2 cabang (pulung kencana dan penawartama) total 3 gudang kecil, masing masing cabang memiliki gudang kecil dan owner juga bisa disebut memiliki gudang kecil dirumah. belum ada yang benar benar bisa disebut gudang pusat karna 3 gudang kecil bisa saling tukar dan kirim stok barang.
++ Apakah dalam 1–2 tahun ke depan ada rencana buka cabang baru?
+- ada 
++ Berapa jumlah pegawai aktif dan sales freelance saat ini, serta apa saja jabatannya?
+- pegawai aktif masing masing cabang ada 2 (1 sebagai kepala toko dan 1 sebagai staff toko) lalu untuk sales freelance tidak terdata karna saat ini siapapun bisa menjadi sales freelance asal kenal dengan owner. 
++ Sebelumnya pencatatan pakai apa (buku nota, Excel, atau aplikasi POS lama)? 
+- pencatatan menggunakan buku dan excel sederhana untuk menulis transaksi penjualan dan pengeluaran saja.
++ Apa masalah terbesar yang paling bikin pusing sekarang?
+- tidak tau jumlah laba pasti dan jumlah tepatnya komisi yang dikeluarkan optik untuk sales, lalu tidak tau budget berapa yang pas untuk dialokasikan untuk promosi karna pembukuan masih sangat sederhana dan tidak tau nilai/labarugi pastinya.
+
+2. Alur Penjualan, Resep, & Pembayaran
++ Bagaimana alur dari pelanggan datang sampai kacamata dibawa pulang?
+- cek mata → pilih frame & lensa → bayar DP → pesan/gosok lensa → ambil & pelunasan.
++ Data apa saja yang wajib dicatat di kartu resep? (SPH, CYL, AXIS, ADD, PD, Prisma, nama pemeriksa/RO, atau ada info lain?)
+- nama pelanggan, usia, alamat, nomor hp/whatsapp, SPH, CYL, AXIS, ADD, PD, Prisma.
++ Apakah menerima pembayaran DP/cicilan, atau selalu lunas di awal?
+- normalnya hanya DP dan pelunasan saat pengambilan barang, tapi ada beberapa pelanggan khusus yang dibiarkan mencicil atas izin owner.
++ Metode pembayaran apa saja yang dipakai (Tunai, QRIS, Transfer, EDC/Kartu)?
+- Tunai, QRIS, Transfer
++ Apakah melayani BPJS Kesehatan, asuransi swasta, atau kerja sama instansi/perusahaan? Kalau iya, bagaimana alur plafon dan penagihan klaimnya?
+- untuk sekarang belum bekerjasama dengan pihak asuransi manapun, namun owner sedang berusaha mengurus kerjasama dengan bpjs dan beberapa perusahaan disekitar optik. 
++ Bagaimana kebijakan garansi / retur / ganti lensa jika pelanggan merasa pusing atau resep kurang cocok?
+- SOP nya pelanggan sudah dijelaskan dari awal saat pembuatan nota (saat dp) lalu ketika dalam jangka waktu tertentu pelanggan ada mengeluhkan kacamatanya petugas akan berkoordinasi dengan owner untuk solusinya. 
+
+3. Manajemen Gudang & Stok
++ Kategori produk apa saja yang dijual?
+- Frame, Lensa Stok, Lensa Order, Softlens, Cairan, Aksesoris/Case/Lap kacamata.
++ Untuk Lensa, apakah optik punya stok lensa jadi di toko, atau mayoritas pesan ke lab/supplier setiap ada order? Kalau punya stok, seberapa detail ingin dilacak (per jenis lensa saja atau sampai per kombinasi SPH/CYL)?
+- untuk lensa setiap gudang punya stok minimum pada masing masing lensa yang umum, jika ada lensa yang tidak ada dan pelanggan bersedia menunggu maka akan di orderkan saat itu juga. untuk pelacakan/tracking, owner hanya berpesan 'yang penting saya tau setiap barang itu dimana atau pindah kemana dan oleh siapa'
++ Apakah optik melakukan faset (potong lensa) sendiri atau lempar ke lab luar? Bagaimana pencatatan kalau ada lensa pecah/gagal potong?
+- ya disetiap cabang melakukan proses faset sendiri, kalau untuk lensa pecah atau gagal maka staff hanya akan berkoordinasi dengan owner tanpa ada pencatatan. untuk denda tergantung kebiakan owner ke karyawan, pengaruhnya besar kemungkinan owner tidak melakukan denda namun tergantu lensa yang diproses saat itu bisa saja karyawan mendapatkan sanksi potong gaji.
++ Bagaimana cara kasih kode barang/barcode sekarang? Apakah frame sudah ditempeli label barcode?
+- untuk saat ini tidak ada kode produk atau barcode secara pribadi oleh alfa optik, namun untuk harga owner melebelinya dengan kode 1-10 yang disamarkan dengan 'rudiyantox' (adi misal harga patokan minimalnya ada di '150' maka kode nya 'ryx')
++ Bagaimana prosedur stok opname sekarang (harian/mingguan/bulanan) dan bagaimana alur pindah stok antar cabang (jika lebih dari 1 toko)?
+- tidak ada, itulah yang membuat owner merasa kewalahan, karna SO hanya dilakukan oleh owner sendiri ketika bermalam di salah satu cabang untuk sidak secara diam diam.
+
+4. Pegawai & Sales Freelance
++ Peran & Batasan Akses: Siapa saja yang boleh melihat harga modal (HPP), mengubah harga jual, memberi diskon manual, atau membatalkan (void) transaksi?
+- harga modal hanya diketahui owner, kepala toko hanya mendapatkan info harga pas yang diberikan owner. harga jual juga sangat dipengaruhi kemampuan berjualan karyawan masing masing cabang untuk bernegosiasi dengan pelanggan. jika ada pelanggan yang meminta diskon maka staf akan berkoordinasi dengan owner secara langsung saat itu juga. 
++ Cara Kerja Sales Freelance:
+- sales freelance mengabari owner jika dia mengirim pelanggan ke cabang tertentu (penawartama atau pulungkencana), lalu onwer akan berkoordinasi dengan kepala toko untuk menanyakan apakah ada transaksi pelanggan dengan nama/alamat yang diberikan oleh sales tadi dan nominal transaksinya, jika ada maka owner akan memberikan komisi 10% kepada sales dari nominal yang tertera di nota (nominal deal pegawai alfa optik dengan pelanggan yang dikirim oleh sales)
++ Bagaimana mereka jualan? (Bawa customer ke toko, terima pesanan di luar, atau ikut event/bazar?)
+- hanya mengarahkan pelanggan ke toko. untuk event tertentu sejauh ini hanya di handle oleh owner sendiri, namun owner ada rencana untuk membentuk tim marketing untuk menangani hal hal semacam ini.
++ Apakah mereka membawa stok fisik frame keluar toko? Kalau iya, bagaimana kontrol peminjaman dan pengembaliannya?
+- barang yang dibawa adalah gudang kecil yang saya sebutkan ada di owner tadi.
++ Apakah mereka boleh menerima uang cash langsung dari pelanggan, atau pembayaran wajib langsung ke rekening/kasir toko?
+- semua transaksi event langsung masuk ke owner karna owner langsung yang menghandle event atau kerjasama tertentu (misalnya sekolahan atau instansi)
++ Aturan Komisi & Gaji:
+- untuk pegawai memiliki gaji pokok + komisi untuk pemrosesan faset + pemeriksaan (tapi khusus pemeriksaan ini dihitung ketika pelanggan closing atau deal bertransaksi membuat kacamata di alfa optik). untuk sales freelance hanya ada komisi 10% ketika pelanggan yang dia arahkan ke optik closing atau deal bertransaksi membuat kacamata di alfa optik.
++ Komisi dihitung dari omzet penjualan atau dari margin/laba?
+- (saya tidak tau pasti maksud dari pertanyaan ini, atau mungkin sudah terjawab oleh beberapa poin lainnya)
++ Persentasenya flat atau bertingkat berdasarkan target / kategori produk (misal frame dapat sekian %, lensa sekian %)?
+- (saya tidak tau pasti maksud dari pertanyaan ini, atau mungkin sudah terjawab oleh beberapa poin lainnya)
++ Kapan komisi dianggap sah/cair: saat DP masuk, saat lunas, atau setelah barang diambil?
+- saat transaksi selesai/pelunasan.
++ Kalau transaksi pakai promo/diskon besar, apakah komisi ikut dipotong atau tetap?
+- komisi sales freelance dihitung berdasarkan nilai yang tertera di nota (misalkan transaksi sebenarnya adalah 1jt tapi sedang ada diskon 10% maka notanya menjadi 900k, lalu komisi yang didapatkan oleh sales freelance adalah 90k berdasarkan komisi 10% dari closing nota 900k) 
++ Apakah pegawai toko (kasir/RO/SPG) juga dapat komisi/insentif, atau gaji pokok + bonus target toko saja?
+- komisi/insentif pegawai optik ada dari pemeriksaan dan faset, lalu ada kebijakan owner jika tembus target (misal 20jt) maka akan diberikan bonus (namun owner tidak memberi tau berapa nominal bonusnya)
+
+5. Harga, Diskon, Promo, & Event
++ Jenis promo apa saja yang paling sering dijalankan? (Diskon %, potongan Rp, Harga Paket Frame + Lensa, Buy 1 Get 1, voucher, harga khusus member/instansi).
+- sejauh ini hanya ada beberapa jenis promo saja: Diskon %, potongan Rp, Harga Paket Frame + Lensa.
++ Kalau bikin Event / Bazar (misal di kampus, mall, atau kantor), apakah harga barangnya berubah khusus di event itu, dan apakah laporannya perlu dipisah per event untuk lihat untung-ruginya?
+- tidak perlu dipisah karna owner menggunakan harga yang sama lalu dipotong Diskon %, potongan Rp, Harga Paket Frame + Lensa.
++ Apakah promo boleh digabung (stacking), misalnya promo paket + diskon tambahan?
+- sejauh ini iya masih bisa begitu tapi pegawai tetap harus berkoordinasi dengan owner
++ Apakah kasir/sales boleh kasih diskon nego di tempat? Kalau boleh, berapa batas maksimalnya dan siapa yang berwenang memberi approval jika melewati batas?
+- tetap wajib berkoordinasi denga owner by phone.
+
+6. Dashboard & Laporan untuk Owner
++ Setiap hari/minggu, angka apa yang paling pertama ingin dilihat owner saat membuka aplikasi? (Contoh: omzet hari ini, uang kas masuk, jumlah order belum diambil, stok menipis, atau laba bersih).
+- owner mengatakan dia pernah melihat aplikasi milik temannya (yang juga pemilik optik) dia tertarik karna bisa memantau omset, jumlah transaksi, pemasukan, pengeluaran, laba bersih dan semuanya bisa di filter perhari/minggu/bulan/tahun. namun dia juga mengatakan keluhan temannya karna itu hanya bisa dilakukan di komputer/laptop saja tidak bisa dari android/ios nya
++ Laporan apa saja yang wajib ada dan bisa diekspor (Excel/PDF)?
+- stok untuk stock opname, transaksi percabang, peforma sales (termasuk omsen yang mereka hasilkan dari mengirim pelanggan dan komisi yang kita keluarkan untuk mereka)
++ Penjualan per hari/bulan/cabang/event
+- ya
++ Laba Rugi (apakah biaya operasional seperti listrik, sewa, gaji juga mau dicatat di SIMO ini atau cukup laba kotor penjualan saja?)
+- ya owner mau semua tercatat dan bisa dipantau disini
++ Rekap komisi pegawai & sales freelance
+- ya
++ Laporan stok (fast moving, dead stock, nilai aset gudang, softlens mendekati expired)
+- ya
++ Laporan piutang (DP belum lunas & klaim BPJS/instansi)
+- ya
+
+7. Teknis, Perangkat, & Prioritas Implementasi
++ Perangkat apa yang sudah ada di toko sekarang? (PC/Laptop, Tablet, Printer Struk Thermal, Printer Barcode, Scanner Barcode).
+- semua itu belum ada sama sekali
++ Bagaimana kondisi internet di toko dan di lokasi sales freelance/event?
+- masing masing cabang ada wifi. 
++ Apakah owner butuh fitur tambahan seperti kirim struk/notifikasi "kacamata sudah jadi" lewat WhatsApp?
+- ya, owner sangat tertarik dengan fitur ini.
++ Dari semua modul tadi, mana yang paling mendesak dipakai duluan (Target Go-Live Fase 1)?
+- manajemen transaksi, pengelolaan stok dan sales. owner mengatakan setidaknya setiap cabang bisa mencatat transaksinya di di simo dan bisa dipantau langsung oleh owner, lalu komisi setiap sales juga bisa terekap.
+
+#lalu tambahan karna kita menyinggung kirim struk/notifikasi lewat WhatsApp tadi, owner bertanya apakah memungkinkan jika kita juga mengelola pelanggan seperti memberikan pengingat 6 bulan dari transaksi terakhir mereka dan mengingatkan untu memeriksa minimal 6 bulan sekali?

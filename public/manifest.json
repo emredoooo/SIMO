@@ -1,0 +1,18 @@
+{
+  "name": "SIMO Alfa Optik",
+  "short_name": "SIMO Optik",
+  "description": "Sistem Informasi Manajemen Optik — Kasir, Gudang, Sales & Laporan Owner",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#F4F7FB",
+  "theme_color": "#014AAD",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/alfa-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
